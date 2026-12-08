@@ -196,7 +196,7 @@ Détails dans [docs/MODELE_GRAPHE.md](docs/MODELE_GRAPHE.md), requêtes dans [ne
 `Data engineering` · `Data lake Parquet` · `SQL analytique (DuckDB)` · `Bases graphe (Cypher)` · `Analyse de réseau` · `Machine learning` · `Statistiques (z-scores, Mann-Whitney)` · `Data visualisation` · `Git / GitHub`
 
 ## Auteur
-**Said Mazzi**, Data Analyst en formation (AJC Formation)
-[LinkedIn](https://www.linkedin.com/in/VOTRE-PROFIL) · [GitHub](https://github.com/VOTRE_PSEUDO)
+**Said Mazzi**, Data Analyst Data & BI
+[LinkedIn](https://www.linkedin.com/in/said-mazzi-data/) · [GitHub](https://github.com/saidmazzi)
 
 Licence [MIT](LICENSE). Données publiques : BTS, NOAA et OurAirports.
