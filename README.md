@@ -120,14 +120,14 @@ Les codes d'annulation confirment cette lecture : du 7 au 13 novembre, la cause 
 | Groupe 0 : météo et compagnie | 48 aéroports, 15 239 vols en moyenne, retard moyen de 10,6 min, météo 0,110, compagnie 0,373 (DTW, MSP, HNL, MKE, OKC, GRR, TUL, DSM) |
 | Géographie | le groupe 0 est plus au nord (latitude médiane 39,0° contre 35,2°, p = 0,0025) ; pas d'écart est-ouest net (p = 0,31) |
 
-<!-- Après la cellule « Réparer l'export PNG » puis la Partie 5, retirez ces balises pour afficher les figures :
+
 ![Causes par mois](figures/01_causes_par_mois.png)
 ![Épisodes de novembre](figures/06_episodes_novembre.png)
 ![Simulation de retrait](figures/05_simulation_retrait.png)
 ![Comparaison des modèles](figures/ml_01_comparaison_modeles.png)
 ![Carte des groupes](figures/09_carte_clusters.png)
 ![Scène Bloom](captures/figure10_bloom_groupes_pagerank.png)
--->
+
 
 ## Structure du dépôt
 ```
