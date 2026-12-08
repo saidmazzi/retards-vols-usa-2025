@@ -7,7 +7,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white)
 ![Licence MIT](https://img.shields.io/badge/licence-MIT-green)
-[![Vérification](https://github.com/VOTRE_PSEUDO/retards-vols-usa-2025/actions/workflows/verification.yml/badge.svg)](https://github.com/VOTRE_PSEUDO/retards-vols-usa-2025/actions)
+[![Vérification](https://github.com/saidmazzi/retards-vols-usa-2025/actions/workflows/verification.yml/badge.svg)](https://github.com/saidmazzi/retards-vols-usa-2025/actions)
 
 > **En une phrase :** pipeline Big Data 100 % cloud et gratuit qui analyse **7 millions de vols** intérieurs américains de 2025, croisés avec la météo horaire NOAA, pour expliquer les causes de retard, tester la prévision par machine learning et mesurer la résilience du réseau dans une base graphe **Neo4j Aura**.
 
@@ -161,7 +161,7 @@ retards-vols-usa-2025/
 3. Dans Colab, ajoutez les secrets (icône clé) `NEO4J_AURA_URI`, `NEO4J_USERNAME` et `NEO4J_AURA_PWD`.
 4. Exécutez la cellule 0, puis les Parties 1 à 4 dans l'ordre.
 
-[![Ouvrir dans Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VOTRE_PSEUDO/retards-vols-usa-2025/blob/main/notebooks/projet_vols_2025_complet.ipynb)
+[![Ouvrir dans Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/saidmazzi/retards-vols-usa-2025/blob/main/notebooks/projet_vols_2025_complet.ipynb)
 
 | Partie | Contenu | Durée indicative |
 |---|---|---|
