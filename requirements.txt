@@ -1,0 +1,13 @@
+pandas
+numpy
+pyarrow
+duckdb
+requests
+timezonefinder
+scikit-learn
+scipy
+networkx
+neo4j
+plotly
+kaleido
+psutil
